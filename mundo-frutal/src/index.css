@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&family=Space+Grotesk:wght@400;500;700;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-primary: #F27D26;
+  --color-primary-container: #3d1b06;
+  --color-on-primary-container: #ffd6be;
+  
+  --color-secondary: #ffffff;
+  --color-secondary-container: #1c1c1c;
+  --color-on-secondary-container: #ffffff;
+  
+  --color-tertiary: #ffffff;
+  --color-tertiary-container: #1c1c1c;
+  --color-on-tertiary-container: #ffffff;
+  
+  --color-surface: #050505;
+  --color-surface-container: #0a0a0a;
+  --color-surface-container-low: #121212;
+  --color-surface-container-lowest: #020202;
+  --color-surface-container-high: #1c1c1c;
+  --color-on-surface: #ffffff;
+  --color-on-surface-variant: #ababab;
+}
+
+@layer utilities {
+  .glass-panel {
+    background: rgba(10, 10, 10, 0.7);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+}
+

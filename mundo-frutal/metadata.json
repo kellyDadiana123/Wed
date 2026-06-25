@@ -1,0 +1,6 @@
+{
+  "name": "Mundo Frutal",
+  "description": "Explora la ciencia, los beneficios y la nutrición de la naturaleza en un diccionario y calculadora frutal inteligente impulsada por IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
